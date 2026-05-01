@@ -57,6 +57,7 @@ s = exp(-2*1i * range_vector.' * k_vector);
 temp_vec = fft(s , n_x, 1);
 F_x_y = fftshift( temp_vec , 1);
 
+
 %now we build k_x 
 dk_x = ( 2 * pi ) / (n_x * delta_x);
 start_k_x = -n_x/2;
